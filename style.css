@@ -1,0 +1,801 @@
+/*!* Основен body и html *!*/
+/*html, body {*/
+/*    height: 100%;*/
+/*    margin: 0;*/
+/*    font-family: Arial, sans-serif;*/
+/*    background: #f3f3f3;*/
+/*    color: #333;*/
+/*}*/
+
+/*!* Wrapper за sticky footer *!*/
+/*.wrapper {*/
+/*    min-height: 100%;*/
+/*    display: flex;*/
+/*    flex-direction: column;*/
+/*}*/
+
+/*main {*/
+/*    flex: 1;*/
+/*}*/
+
+/*!* NAVBAR *!*/
+/*nav {*/
+/*    background: #222;*/
+/*    padding: 15px 20px;*/
+/*    display: flex;*/
+/*    gap: 20px;*/
+/*    flex-wrap: wrap;*/
+/*}*/
+
+/*nav a {*/
+/*    color: white;*/
+/*    text-decoration: none;*/
+/*    font-size: 18px;*/
+/*    padding: 5px 10px;*/
+/*    border-radius: 5px;*/
+/*    transition: 0.3s;*/
+/*}*/
+
+/*body > div > main > div.header {*/
+/*    display: flex;*/
+/*    align-items: flex-end; !* го спушта текстот долу *!*/
+/*    justify-content: center; !* центрира хоризонтално *!*/
+/*    height: 350px; !* задржуваш висината на header *!*/
+/*    padding-bottom: 20px; !* малку простор од долу *!*/
+/*    text-align: center; !* текстот останува по средина *!*/
+/*    color: #d1ce48;*/
+/*}*/
+
+
+/*nav a:hover {*/
+/*    background: #444;*/
+/*    text-decoration: none;*/
+/*}*/
+
+/*!* HEADER (само за index.html) *!*/
+/*.header {*/
+/*    background: url('images/logo.jpg') center/cover no-repeat;*/
+/*    height: 350px;*/
+/*    display: flex;*/
+/*    align-items: center;*/
+/*    justify-content: center;*/
+/*    color: white;*/
+/*    text-shadow: 0 0 8px black;*/
+/*    font-size: 40px;*/
+/*}*/
+
+/*!* MENU CONTAINER *!*/
+/*.menu-container {*/
+/*    width: 80%;*/
+/*    margin: 30px auto;*/
+/*}*/
+
+/*.category {*/
+/*    background: #fff;*/
+/*    padding: 20px;*/
+/*    margin-bottom: 20px;*/
+/*    border-radius: 10px;*/
+/*    box-shadow: 0px 2px 5px rgba(0,0,0,0.2);*/
+/*}*/
+
+/*h2 {*/
+/*    border-bottom: 2px solid #ddd;*/
+/*    padding-bottom: 5px;*/
+/*}*/
+
+/*.item {*/
+/*    display: flex;*/
+/*    justify-content: space-between;*/
+/*    padding: 8px 0;*/
+/*}*/
+
+/*.item-name {*/
+/*    font-weight: bold;*/
+/*}*/
+
+/*.item-price {*/
+/*    color: #d1ce48;*/
+/*    font-weight: bold;*/
+/*}*/
+
+/*!* FOOTER *!*/
+/*.footer {*/
+/*    background: #222;*/
+/*    color: white;*/
+/*    padding: 25px;*/
+/*    text-align: center;*/
+/*}*/
+
+/*.footer p {*/
+/*    margin: 5px 0;*/
+/*}*/
+
+/*.white-link {*/
+/*    color: white;*/
+/*    text-decoration: none;*/
+/*}*/
+
+/*.white-link:hover {*/
+/*    text-decoration: underline;*/
+/*}*/
+/* Основен body и html*/
+/*html, body {*/
+/*    height: 100%;*/
+/*    margin: 0;*/
+/*    font-family: Arial, sans-serif;*/
+/*    background: #f3f3f3;*/
+/*    color: #333;*/
+/*}*/
+
+/*!* Wrapper за sticky footer *!*/
+/*.wrapper {*/
+/*    min-height: 100%;*/
+/*    display: flex;*/
+/*    flex-direction: column;*/
+/*}*/
+
+/*main {*/
+/*    flex: 1;*/
+/*}*/
+
+/*!* NAVBAR *!*/
+/*nav {*/
+/*    background: #222;*/
+/*    padding: 15px 20px;*/
+/*    display: flex;*/
+/*    gap: 20px;*/
+/*    flex-wrap: wrap;*/
+/*}*/
+
+/*nav a {*/
+/*    color: white;*/
+/*    text-decoration: none;*/
+/*    font-size: 18px;*/
+/*    padding: 5px 10px;*/
+/*    border-radius: 5px;*/
+/*    transition: 0.3s;*/
+/*}*/
+
+/*nav a:hover {*/
+/*    background: #444;*/
+/*    text-decoration: none;*/
+/*}*/
+
+/*!* HEADER (само за index.html) *!*/
+/*.header {*/
+/*    background: url('images/logo.jpg') center/cover no-repeat;*/
+/*    height: 350px;*/
+/*    display: flex;*/
+/*    align-items: center;*/
+/*    justify-content: center;*/
+/*    color: white;*/
+/*    text-shadow: 0 0 8px black;*/
+/*    font-size: 40px;*/
+/*}*/
+
+/*!* MENU CONTAINER *!*/
+/*.menu-container {*/
+/*    width: 80%;*/
+/*    margin: 30px auto;*/
+/*}*/
+
+/* Категорија на јадења*/
+/*.category {*/
+/*    background: #fff;*/
+/*    padding: 20px;*/
+/*    margin-bottom: 25px;*/
+/*    border-radius: 15px;*/
+/*    box-shadow: 0px 2px 5px rgba(0,0,0,0.2);*/
+/*}*/
+
+/*h2 {*/
+/*    border-bottom: 2px solid #ddd;*/
+/*    padding-bottom: 5px;*/
+/*    margin-bottom: 15px;*/
+/*}*/
+
+/*!* ITEM со слика *!*/
+/*.item {*/
+/*    display: flex;*/
+/*    align-items: center;*/
+/*    gap: 15px;*/
+/*    margin-bottom: 15px;*/
+/*}*/
+
+/*.item img {*/
+/*    width: 120px;*/
+/*    height: auto;*/
+/*    border-radius: 10px;*/
+/*    object-fit: cover;*/
+/*    box-shadow: 0 2px 5px rgba(0,0,0,0.2);*/
+/*}*/
+
+/*.item span {*/
+/*    font-weight: bold;*/
+/*    font-size: 18px;*/
+/*}*/
+
+/*!* Постоечки стил за item-price ако го користиш *!*/
+/*.item-price {*/
+/*    color: #d1ce48;*/
+/*    font-weight: bold;*/
+/*}*/
+
+/*!* FOOTER *!*/
+/*.footer {*/
+/*    background: #222;*/
+/*    color: white;*/
+/*    padding: 25px;*/
+/*    text-align: center;*/
+/*}*/
+
+/*.footer p {*/
+/*    margin: 5px 0;*/
+/*}*/
+
+/*.white-link {*/
+/*    color: white;*/
+/*    text-decoration: none;*/
+/*}*/
+
+/*.white-link:hover {*/
+/*    text-decoration: underline;*/
+/*}*/
+
+/*body > div > main > div.header > h1{*/
+/*    font-size: 50px;*/
+/*}*/
+
+
+
+/*body > div > main > div.menu-containerIndex {*/
+/*    width: 80%;*/
+/*    margin: 40px auto; !* центрира на страната *!*/
+/*    padding: 20px;*/
+/*    background: white; !* бојата која ја сакаш *!*/
+/*    border-radius: 20px;*/
+/*    box-shadow: 0 10px 20px rgba(0,0,0,0.1);*/
+/*    display: flex;*/
+/*    flex-direction: column;*/
+/*    align-items: center;*/
+/*    text-align: center;*/
+/*    transition: transform 0.3s ease, box-shadow 0.3s ease;            !* Боја на текстот *!*/
+/*}*/
+
+/*body > div > main > div.menu-containerIndex {*/
+/*    transform: translateY(-5px);*/
+/*    box-shadow: 0 15px 30px rgba(0,0,0,0.15);*/
+/*}*/
+
+/*body > div > main > div.menu-containerIndex > h2{*/
+/*    color: black;*/
+/*}*/
+
+/*body > div > main > div.menu-containerIndex > p:nth-child(2) {*/
+/*    color: black;*/
+/*}*/
+/*body > div > main > div.menu-containerIndex > p:nth-child(3) {*/
+/*    color: black;*/
+/*}*/
+/*body > div > main > div.menu-containerIndex > p:nth-child(4) {*/
+/*    color: black;*/
+/*}*/
+
+/*----------------------------------------------------------------------------------*/
+/* Основен body и html */
+/*html, body {*/
+/*    height: 100%;*/
+/*    margin: 0;*/
+/*    font-family: Arial, sans-serif;*/
+/*    background: black; !* црна позадина за сите страници *!*/
+/*    color: white; !* бел текст *!*/
+/*}*/
+
+/*!* Wrapper за sticky footer *!*/
+/*.wrapper {*/
+/*    min-height: 100%;*/
+/*    display: flex;*/
+/*    flex-direction: column;*/
+/*}*/
+
+/*main {*/
+/*    flex: 1;*/
+/*}*/
+
+/*!* NAVBAR *!*/
+/*nav {*/
+/*    background: #111; !* потемна боја за navbar *!*/
+/*    padding: 15px 20px;*/
+/*    display: flex;*/
+/*    gap: 20px;*/
+/*    flex-wrap: wrap;*/
+/*}*/
+
+/*nav a {*/
+/*    color: white;*/
+/*    text-decoration: none;*/
+/*    font-size: 18px;*/
+/*    padding: 5px 10px;*/
+/*    border-radius: 5px;*/
+/*    transition: 0.3s;*/
+/*}*/
+
+/*nav a:hover {*/
+/*    background: #444;*/
+/*    text-decoration: none;*/
+/*}*/
+
+/*.header h1 {*/
+/*    margin-top: 200px; !* го спушта подолу уште повеќе *!*/
+/*}*/
+
+/*!* HEADER (само за index.html) *!*/
+/*.header {*/
+/*    background: url('images/logo.jpg') center/cover no-repeat;*/
+/*    height: 350px;*/
+/*    display: flex;*/
+/*    align-items: center;*/
+/*    justify-content: center;*/
+/*    color: #d1ce48; !* жолт-златен текст за contrast *!*/
+/*    text-shadow: 0 0 8px black;*/
+/*    font-size: 40px;*/
+/*}*/
+
+/*body > div > main > div.header > h1 {*/
+/*    font-size: 50px;*/
+/*}*/
+
+/*!* MENU CONTAINER *!*/
+/*.menu-container,*/
+/*body > div > main > div.menu-containerIndex {*/
+/*    width: 80%;*/
+/*    margin: 30px auto;*/
+/*    padding: 20px;*/
+/*    background: #111; !* темна позадина за секој menu container *!*/
+/*    border-radius: 15px;*/
+/*    box-shadow: 0px 2px 10px rgba(255,255,255,0.1); !* светло-сива сенка за контраст *!*/
+/*    color: white;*/
+/*    display: flex;*/
+/*    flex-direction: column;*/
+/*    align-items: center;*/
+/*    text-align: center;*/
+/*    transition: transform 0.3s ease, box-shadow 0.3s ease;*/
+/*}*/
+
+/*body > div > main > div.menu-containerIndex {*/
+/*    transform: translateY(-5px);*/
+/*    box-shadow: 0 15px 30px rgba(255,255,255,0.15);*/
+/*}*/
+
+/*body > div > main > div.menu-containerIndex > h2,*/
+/*body > div > main > div.menu-containerIndex > p {*/
+/*    color: white; !* бел текст за секој елемент *!*/
+/*}*/
+
+/*!* CATEGORY / ITEM *!*/
+/*.category {*/
+/*    background: #222; !* потемна категорија *!*/
+/*    padding: 20px;*/
+/*    margin-bottom: 20px;*/
+/*    border-radius: 10px;*/
+/*    box-shadow: 0px 2px 5px rgba(255,255,255,0.1);*/
+/*}*/
+
+/*h2 {*/
+/*    border-bottom: 2px solid #555;*/
+/*    padding-bottom: 5px;*/
+/*    margin-bottom: 15px;*/
+/*}*/
+
+/*.item {*/
+/*    display: flex;*/
+/*    align-items: center;*/
+/*    justify-content: space-between;*/
+/*    gap: 15px;*/
+/*    padding: 8px 0;*/
+/*    margin-bottom: 15px;*/
+/*    color: white; !* бел текст *!*/
+/*}*/
+
+/*.item img {*/
+/*    width: 180px;*/
+/*    height: auto;*/
+/*    border-radius: 15px;*/
+/*    object-fit: cover;*/
+/*    box-shadow: 0 4px 8px rgba(0,0,0,0.4);*/
+/*}*/
+
+/*.item-name {*/
+/*    font-weight: bold;*/
+/*}*/
+
+/*.item-price {*/
+/*    color: #d1ce48; !* жолта/златна боја за цени *!*/
+/*    font-weight: bold;*/
+/*}*/
+
+/*!* FOOTER *!*/
+/*.footer {*/
+/*    background: #111;*/
+/*    color: white;*/
+/*    padding: 25px;*/
+/*    text-align: center;*/
+/*}*/
+
+/*.footer p {*/
+/*    margin: 5px 0;*/
+/*}*/
+
+/*.white-link {*/
+/*    color: white;*/
+/*    text-decoration: none;*/
+/*}*/
+
+/*.white-link:hover {*/
+/*    text-decoration: underline;*/
+/*}*/
+
+/*!* Сите item да имаат иста големина *!*/
+/*.menu-container .category .item {*/
+/*    width: 250px;          !* фиксна ширина *!*/
+/*    height: 300px;         !* фиксна висина *!*/
+/*    box-sizing: border-box; !* да се вклучат padding и border во големината *!*/
+/*    display: flex;          !* за уредување на содржината *!*/
+/*    flex-direction: column; !* сликата над info *!*/
+/*    align-items: center;    !* центрирање хоризонтално *!*/
+/*    justify-content: space-between; !* растојание помеѓу сликата и текстот *!*/
+/*    margin: 10px;           !* мал простор меѓу item-ите *!*/
+/*}*/
+
+
+/*!* Сликите внатре во item *!*/
+/*.menu-container .category .item img {*/
+/*    max-width: 100%;*/
+/*    max-height: 187.5px;  !* зголемено за 25% *!*/
+/*    object-fit: cover;*/
+/*    border-radius: 10px;*/
+/*}*/
+
+
+/*!* Содржината на item-info *!*/
+/*.menu-container .category .item-info {*/
+/*    text-align: center;*/
+/*    margin-top: 10px;*/
+/*}*/
+
+/*.menu-container {*/
+/*    display: flex;*/
+/*    flex-wrap: wrap; !* за нов ред ако не влегуваат во еден *!*/
+/*    gap: 20px;       !* растојание меѓу item-ите *!*/
+/*    justify-content: center; !* центрирање на сите item-и *!*/
+/*}*/
+
+/*!* Анимација при ховер на секој item *!*/
+/*.menu-container .category .item {*/
+/*    transition: transform 0.3s ease, box-shadow 0.3s ease;*/
+/*}*/
+
+/*.menu-container .category .item:hover {*/
+/*    transform: translateY(-10px) scale(1.05); !* малио скок и зголемување *!*/
+/*    box-shadow: 0 10px 20px rgba(255,255,255,0.2);*/
+/*}*/
+
+/*!* Бледење на сликите при ховер *!*/
+/*.menu-container .category .item img {*/
+/*    transition: transform 0.3s ease, filter 0.3s ease;*/
+/*}*/
+
+/*.menu-container .category .item:hover img {*/
+/*    transform: scale(1.1);  !* зголемување на сликата *!*/
+/*    filter: brightness(1.1); !* малку посветла слика *!*/
+/*}*/
+
+/*!* Анимација на text при ховер *!*/
+/*.item-name, .item-price {*/
+/*    transition: color 0.3s ease;*/
+/*}*/
+
+/*.menu-container .category .item:hover .item-name {*/
+/*    color: #d1ce48; !* златна боја при ховер *!*/
+/*}*/
+
+/*.menu-container .category .item:hover .item-price {*/
+/*    color: #ffffff; !* текстот на цената бел при ховер *!*/
+/*}*/
+
+/*!* Нежно бледење на категориите при појавување *!*/
+/*.category {*/
+/*    opacity: 0;*/
+/*    transform: translateY(20px);*/
+/*    animation: fadeInUp 0.6s forwards;*/
+/*    animation-delay: 0.2s;*/
+/*}*/
+
+/*.category:nth-child(1) { animation-delay: 0.1s; }*/
+/*.category:nth-child(2) { animation-delay: 0.2s; }*/
+/*.category:nth-child(3) { animation-delay: 0.3s; }*/
+/*.category:nth-child(4) { animation-delay: 0.4s; }*/
+/*.category:nth-child(5) { animation-delay: 0.5s; }*/
+/*.category:nth-child(6) { animation-delay: 0.6s; }*/
+/*.category:nth-child(7) { animation-delay: 0.7s; }*/
+/*.category:nth-child(8) { animation-delay: 0.8s; }*/
+
+/*@keyframes fadeInUp {*/
+/*    to {*/
+/*        opacity: 1;*/
+/*        transform: translateY(0);*/
+/*    }*/
+/*}*/
+/*----------------------------------------------------------------------------------*/
+
+/* Основен body и html */
+html, body {
+    height: 100%;
+    margin: 0;
+    font-family: 'Poppins', Arial, sans-serif; /* модерен фонт */
+    background: linear-gradient(135deg, #111, #1a1a1a); /* градиентна позадина */
+    color: white; /* бел текст */
+    transition: background 0.5s ease;
+}
+
+/* Wrapper за sticky footer */
+.wrapper {
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+/* NAVBAR */
+nav {
+    background: #111; /* потемна боја за navbar */
+    padding: 15px 20px;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: 0.3s ease, transform 0.3s ease;
+}
+
+nav a:hover {
+    background: #444;
+    color: #d1ce48; /* акцент боја при hover */
+    transform: scale(1.05);
+    text-decoration: none;
+}
+
+.header h1 {
+    margin-top: 200px; /* го спушта подолу уште повеќе */
+}
+
+/* HEADER (само за index.html) */
+.header {
+    background: url('images/LoungeLogo.jpg') center/cover no-repeat;
+    height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #d1ce48; /* жолт-златен текст за contrast */
+    text-shadow: 0 0 8px black;
+    font-size: 40px;
+}
+
+body > div > main > div.header > h1 {
+    font-size: 50px;
+}
+
+/* MENU CONTAINER */
+.menu-container,
+body > div > main > div.menu-containerIndex {
+    width: 80%;
+    margin: 30px auto;
+    padding: 20px;
+    background: rgba(255,255,255,0.05); /* полупрозирна модерна позадина */
+    border-radius: 15px;
+    box-shadow: 0px 5px 20px rgba(255,255,255,0.1);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+body > div > main > div.menu-containerIndex {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(255,255,255,0.15);
+}
+
+body > div > main > div.menu-containerIndex > h2,
+body > div > main > div.menu-containerIndex > p {
+    color: white; /* бел текст за секој елемент */
+}
+
+/* CATEGORY / ITEM */
+.category {
+    background: rgba(255,255,255,0.05); /* полупрозирно за glass ефект */
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.6);
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.6s forwards;
+}
+
+h2 {
+    border-bottom: 2px solid #555;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+
+/* Анимација fadeInUp за category */
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.category:nth-child(1) { animation-delay: 0.1s; }
+.category:nth-child(2) { animation-delay: 0.2s; }
+.category:nth-child(3) { animation-delay: 0.3s; }
+.category:nth-child(4) { animation-delay: 0.4s; }
+.category:nth-child(5) { animation-delay: 0.5s; }
+.category:nth-child(6) { animation-delay: 0.6s; }
+.category:nth-child(7) { animation-delay: 0.7s; }
+.category:nth-child(8) { animation-delay: 0.8s; }
+
+.item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 8px 0;
+    margin-bottom: 15px;
+    color: white;
+    width: 250px;
+    height: 300px;
+    box-sizing: border-box;
+    margin: 10px;
+    border-radius: 15px;
+    background: rgba(0,0,0,0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.item:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 12px 30px rgba(255,255,255,0.2);
+}
+
+.item img {
+    width: 100%;
+    max-height: 187.5px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+    transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+.item:hover img {
+    transform: scale(1.12) rotate(1deg);
+    filter: brightness(1.1) contrast(1.1);
+}
+
+.item-name, .item-price {
+    transition: color 0.3s ease;
+}
+
+.item:hover .item-name {
+    color: #d1ce48;
+}
+
+.item:hover .item-price {
+    color: #ffffff;
+}
+
+.menu-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+/* FOOTER */
+.footer {
+    background: #111;
+    color: white;
+    padding: 25px;
+    text-align: center;
+    transition: background 0.3s ease;
+}
+
+.footer p {
+    margin: 5px 0;
+}
+
+.white-link {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.white-link:hover {
+    color: #d1ce48;
+    text-decoration: underline;
+    transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .menu-container {
+        width: 95%;
+    }
+    .menu-container .category .item {
+        width: 100%;
+        height: auto;
+    }
+}
+
+
+/* Modal за click-to-zoom слики */
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.85);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    position: relative;
+    max-width: 80%;
+    max-height: 80%;
+}
+
+.modal-content img {
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(255,255,255,0.2);
+}
+
+.modal-content .close {
+    position: absolute;
+    top: -15px;
+    right: -15px;
+    font-size: 30px;
+    color: white;
+    cursor: pointer;
+    background: rgba(0,0,0,0.6);
+    border-radius: 50%;
+    padding: 2px 10px;
+    transition: 0.3s;
+}
+
+.modal-content .close:hover {
+    background: #d1ce48;
+    color: black;
+}
+
+/* Reveal animation */
+.show {
+    opacity: 1 !important;
+    transform: translateY(0) !important;
+}
